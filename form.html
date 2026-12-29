@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Registstion Form</h1>
+    <form id="myform" >
+         <label> Name 😊 </label> <br>  <br>
+    <input type="text" id="name" placeholder="Enter Your Name              😊"> <br> <br> 
+
+    <label> Email ✉️ </label> <br><br> 
+    <input type="text"  id="email"  placeholder="Enter Your email              ✉️ "><br> <br> 
+    <label> Phone 📞 </label> <br> <br>
+    <input type="text" id="phone" placeholder="Enter Your Phone no        📞"><br> <br> 
+    <button type="submit">Submit</button>
+    </form>
+   
+    <p id="error" style="color: red"></p>
+    <p id="success" style="color: green"></p>
+
+    <script>
+        document.getElementById("myform").addEventListener("submit",function(event){
+            event.preventDefault();
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let phone = document.getElementById("phone").value;
+
+            let error = document.getElementById("error");
+            let success = document.getElementById("success");
+
+            error.textContent=""
+            success.textContent=""
+
+            if(name === ""){
+                error.textContent= "Enter Your valid name"
+            }
+            else if(!email.includes("@") || !email.includes(".")){
+                error.textContent= "Enter your valid Email"
+            }
+            else if(phone.length != 10){
+                error.textContent="Number is Not Valid"
+            }
+            else{
+                success.textContent="Successfully Submitted"
+
+            }
+
+
+        })
+    </script>
+</body>
+</html>

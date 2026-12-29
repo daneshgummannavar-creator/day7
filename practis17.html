@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20250320/pngtree-a-majestic-lion-standing-on-dry-grass-land-during-golden-hour-image_17113517.jpg);
+            background-size: cover;
+            background-position: none  ;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container{
+            width: 500px;
+            border: 2px solid white;
+            margin: 170px auto;
+            padding: 30px ;
+            text-align: center;
+            border-radius: 20px;
+        }
+        h2{
+            color: white;
+        }
+        input{
+            width: 400px;
+            padding: 15px;
+            color: white;
+            background: transparent;
+            font-size: 20px;
+            margin-top: 15px;
+            margin-bottom: 15px;
+            border: 2px solid white;
+            border-radius: 10px;
+        }
+        input:focus{
+            outline: none;
+
+        }
+        input::placeholder{
+            color: white;
+        }
+        label{
+            color: white;
+            display:inline-block;
+            text-align: left;
+            width: 80%;
+            font-size: 25px;
+
+        }
+        span{
+            color: red;
+        }
+        button{
+            padding: 10px 30px ;
+            background: transparent;
+            font-size: 20px;
+            border: 2px solid white;
+            border-radius: 10px ;
+            color: white;
+        }
+        button:hover{
+            background: blue;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Login From</h2>
+        <label>Phone Number</label> <br>
+        <input type="text" placeholder="Enter your phone number"> <br><br>
+
+        <label>Password</label> <br>
+        <input type="text" placeholder="Enter your Password"> <br>
+
+        <button type="submit">Login</button>
+
+    </div>
+</body>
+</html>
